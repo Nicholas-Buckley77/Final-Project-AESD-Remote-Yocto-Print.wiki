@@ -9,7 +9,7 @@ Be able to queue multiple prints consecutively.
 Be able to monitor printing status via camera.
 Be able to connect to and control my Mars 3 printer at the same time.
 Save printing time-lapses and store them locally.
-I want to to this project as I haven't been able to enjoy my 3d printing hobby for a bit because of the setup and accessibility of my printer being too much of a time sink lately. So if I am able to make it remotely accessibly, easy to remotely load printing files and start them, me and my partner can get back into it!
+I want to to this project as I haven't been able to enjoy my 3d printing hobby for a bit because of the setup and accessibility of my printers being too much of a time sink lately. So if I am able to make them remotely accessibly, easy to remotely load printing files and start them, me and my partner can get back into it!
 
 <img width="832" alt="image" src="https://github.com/Nicholas-Buckley77/Final-Project-AESD-Remote-Yocto-Print/assets/123255997/a04ecba6-08d0-4939-8553-3ab84a9d44f0">
 
