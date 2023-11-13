@@ -43,7 +43,7 @@ N/A
 
 # Source Code Organization
 
-Yocto Repository will be hosted at https://github.com/cu-ecen-aeld/final-project-Nicholas-Buckley77
+Yocto Repository will be hosted at https://github.com/Nicholas-Buckley77/Final-Project-AESD-Remote-Yocto-Print
 
 ApplicationX code will be hosted in in a repository at https://github.com/Nicholas-Buckley77/OctoPrint
 
