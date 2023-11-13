@@ -1,16 +1,17 @@
 # Overview
 The project will be a remote 3D printing server project with monitoring and timelapse capabilities! 
-The overall goal of this project is to have a remotely controllable raspberry pi 4 yocto server that me and my partner can control remotely, via our phones or other another PC, to start stop and monitor prints on my neptune 3 Max 3d printer! If I had to list my goals explicitly they would be the following...
+The overall goal of this project is to have a remotely controllable raspberry pi 4 yocto server that me and my partner can control remotely, via our phones or other another PC, to start stop and monitor prints on my neptune 3 Max 3d printer and my SLA Mars 3 printer! If I had to list my goals explicitly they would be the following...
 Be able to connect to and recognize my printer in a yocto based linux distro of my creation.
 Be able to remotely connect to my raspberry pi 4 to access my connected printer.
 Be able to remotely start and stop the printer remotely.
 Be able to specify remote printing files and settings per print.
 Be able to queue multiple prints consecutively.
 Be able to monitor printing status via camera.
+Be able to connect to and control my Mars 3 printer at the same time.
 Save printing time-lapses and store them locally.
 I want to to this project as I haven't been able to enjoy my 3d printing hobby for a bit because of the setup and accessibility of my printer being too much of a time sink lately. So if I am able to make it remotely accessibly, easy to remotely load printing files and start them, me and my partner can get back into it!
 
-<img width="922" alt="image" src="https://github.com/cu-ecen-aeld/final-project-Nicholas-Buckley77/assets/123255997/aa0955ce-86e4-40bf-991d-c5f31032d36b">
+<img width="832" alt="image" src="https://github.com/Nicholas-Buckley77/Final-Project-AESD-Remote-Yocto-Print/assets/123255997/a04ecba6-08d0-4939-8553-3ab84a9d44f0">
 
 
 # Target Build System
@@ -46,8 +47,6 @@ N/A
 Yocto Repository will be hosted at https://github.com/Nicholas-Buckley77/Final-Project-AESD-Remote-Yocto-Print
 
 ApplicationX code will be hosted in in a repository at https://github.com/Nicholas-Buckley77/OctoPrint
-
-We request X additional repositories for application Y and Z.
 
 # Schedule Page
 https://github.com/users/Nicholas-Buckley77/projects/3
