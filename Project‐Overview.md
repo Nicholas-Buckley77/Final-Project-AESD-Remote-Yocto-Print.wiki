@@ -50,4 +50,4 @@ ApplicationX code will be hosted in in a repository at https://github.com/Nichol
 We request X additional repositories for application Y and Z.
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+https://github.com/users/Nicholas-Buckley77/projects/3
