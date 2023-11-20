@@ -48,5 +48,7 @@ Yocto Repository will be hosted at https://github.com/Nicholas-Buckley77/Final-P
 
 ApplicationX code will be hosted in in a repository at https://github.com/Nicholas-Buckley77/OctoPrint
 
+currently I have an updated version of a octoprint layer that I am using in a branch here https://github.com/Nicholas-Buckley77/meta-octoprint
+
 # Schedule Page
 https://github.com/users/Nicholas-Buckley77/projects/3
