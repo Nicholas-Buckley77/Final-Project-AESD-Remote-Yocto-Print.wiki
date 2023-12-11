@@ -1,17 +1,16 @@
 # Overview
 The project will be a remote 3D printing server project with monitoring and timelapse capabilities! 
-The overall goal of this project is to have a remotely controllable raspberry pi 4 yocto server that me and my partner can control remotely, via our phones or other another PC, to start stop and monitor prints on my neptune 3 Max 3d printer and my SLA Mars 3 printer! If I had to list my goals explicitly they would be the following...
+The overall goal of this project is to have a remotely controllable raspberry pi 4 yocto server that me and my girlfriend can control remotely, via our phones or other another PC, to start stop and monitor prints on my neptune 3 Max 3d printer and my Mk3 Prusa printer! If I had to list my goals explicitly they would be the following...
 Be able to connect to and recognize my printer in a yocto based linux distro of my creation.
 Be able to remotely connect to my raspberry pi 4 to access my connected printer.
 Be able to remotely start and stop the printer remotely.
 Be able to specify remote printing files and settings per print.
-Be able to queue multiple prints consecutively.
 Be able to monitor printing status via camera.
-Be able to connect to and control my Mars 3 printer at the same time.
+Be able to connect to both printers at the same time.
 Save printing time-lapses and store them locally.
 I want to to this project as I haven't been able to enjoy my 3d printing hobby for a bit because of the setup and accessibility of my printers being too much of a time sink lately. So if I am able to make them remotely accessibly, easy to remotely load printing files and start them, me and my partner can get back into it!
 
-<img width="832" alt="image" src="https://github.com/Nicholas-Buckley77/Final-Project-AESD-Remote-Yocto-Print/assets/123255997/a04ecba6-08d0-4939-8553-3ab84a9d44f0">
+<img width="833" alt="image" src="https://github.com/Nicholas-Buckley77/Final-Project-AESD-Remote-Yocto-Print/assets/123255997/fd25a15c-8eda-4a5e-99f8-4ec3e3a72564">
 
 
 # Target Build System
@@ -46,9 +45,16 @@ N/A
 
 Yocto Repository will be hosted at https://github.com/Nicholas-Buckley77/Final-Project-AESD-Remote-Yocto-Print
 
-ApplicationX code will be hosted in in a repository at https://github.com/Nicholas-Buckley77/OctoPrint
+Application code will be is located in the https://github.com/OctoPrint/OctoPrint/tree/master Tag 1.9.3
 
-currently I have an updated version of a octoprint layer that I am using in a branch here https://github.com/Nicholas-Buckley77/meta-octoprint
+Then I have updated a version of an open source octoprint layer here to hold all of my recipes and be the meta-octoprint layer https://github.com/Nicholas-Buckley77/meta-octoprint
 
 # Schedule Page
 https://github.com/users/Nicholas-Buckley77/projects/3
+
+# Future Works
+Ensure full camera functionality on startup, currently I only had a borrowed pi cam work without a lot of setup
+Add full plugin install compatibility
+Add full plugin install via yocto
+Gui Progress bar and Control via touch screen
+Create custom print queue
