@@ -32,14 +32,12 @@ For my print queue system I will possibly incorporate a circular buffer of calls
 
 # New Content
 Planned new content coverage...
-* Custom dbus services to handle printing queue
-* Custom services to handle power remote power control
 * Interfacing with other hardware over USB
 * Enabling interfacing with devices over web interfaces / servers
-* Bluetooth based wireless communication API's
+* Create and customize python recipes for yocto
 
 # Shared Material
-N/A
+* Create startup services in the background to enable functionality of program
 
 # Source Code Organization
 
