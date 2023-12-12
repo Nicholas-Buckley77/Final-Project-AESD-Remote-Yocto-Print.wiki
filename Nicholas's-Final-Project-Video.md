@@ -16,6 +16,7 @@ The most difficult Challenges faced when implementing this project were:
 * Understanding and adapting to python version differences
 * Integration of python packages
 * Integration of open source applications, and the bugs that come with
+* Systemd services vs systemv (units and targets vs. init scripts and run levels)
 
 ## Lessons Learned
 The most important topics I learned from this project were:
