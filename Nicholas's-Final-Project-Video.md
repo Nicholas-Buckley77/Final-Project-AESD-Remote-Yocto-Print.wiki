@@ -2,12 +2,13 @@
 This page provide's an overview of Nicholas Buckley's contribution to the AESD Final Project
 
 # Video Outline
-See <video>
+See [<video>](https://drive.google.com/file/d/1rtBd_A9lr_fckDBEbEba-CmsxAeQ63kw/view?usp=drive_link)
 
 This video demonstrates:
 * How to setup the project
-* Setup Raspberry pi for your printer
+* Hardware Overview
 * Printer control via webserver
+* Overview of webserver 
 
 ## Challenges
 The most difficult Challenges faced when implementing this project were:
