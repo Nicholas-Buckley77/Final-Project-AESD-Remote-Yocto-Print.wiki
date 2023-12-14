@@ -2,7 +2,7 @@
 This page provide's an overview of Nicholas Buckley's contribution to the AESD Final Project
 
 # Video Outline
-See [<video>](https://drive.google.com/file/d/1rtBd_A9lr_fckDBEbEba-CmsxAeQ63kw/view?usp=drive_link)
+See [FinalProjectQuickOverviewNB](https://drive.google.com/file/d/1gBtNbJtxqNtyKro5g7wsxzWL3jtLyvOe/view?usp=sharing)
 (as of 12/13/2023 10:46pm it's still uploading)
 
 This video demonstrates:
